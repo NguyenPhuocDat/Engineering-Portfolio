@@ -21,7 +21,7 @@ My main interests are automatic control, robotics, artificial intelligence and c
 | Robotics | Robot modeling, kinematics, dynamics, trajectory tracking |
 | Simulation and optimization | MATLAB, Simulink, Simscape, CasADi |
 | Artificial intelligence | Machine learning, deep learning, computer vision |
-| Programming | Python, C/C++, Java, MATLAB |
+| Programming | Python, C/C++, MATLAB |
 | Backend and deployment | Docker, Coolify, Supabase, Resend, REST APIs |
 | Development tools | Git, GitHub |
 
