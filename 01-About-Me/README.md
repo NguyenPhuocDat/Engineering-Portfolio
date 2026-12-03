@@ -8,4 +8,4 @@
 
 ## Documents
 
-This directory contains my CV and project presentations.
+This directory contains my project presentation.
