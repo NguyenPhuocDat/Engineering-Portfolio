@@ -1,14 +1,11 @@
-# About me
+## Areas of interest
 
-I am a final-year engineering student at
-Grenoble INP - Esisar, specializing in
-Control Systems and Robotics.
+- Automatic control and robotics
+- Model predictive control
+- Nonlinear control
+- Artificial intelligence and computer vision
+- Optimization algorithms
 
-My main interests are:
+## Documents
 
-- Control systems
-- Robotics
-- Artificial intelligence
-- Computer vision
-
-This folder contains my CV and presentations.
+This directory contains my CV and project presentations.
