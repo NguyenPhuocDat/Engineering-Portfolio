@@ -29,4 +29,4 @@ My main interests are automatic control, robotics, artificial intelligence and c
 
 Grenoble INP – Esisar, Université Grenoble Alpes, France.
 
-Engineering degree – Automation.
+Engineering degree – Control Systems and Robotics.
